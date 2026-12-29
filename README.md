@@ -1,6 +1,6 @@
 ### Hi, I'm Viswanth 👋
 
-Full-stack developer from Andhra Pradesh, building web apps and AI products with React, Next.js, NestJS and FastAPI.
+AI engineer from Andhra Pradesh. I build AI agents, take on freelance projects, do research, and make games.
 
 ### Open source
 
